@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Untuk Kamu mr aberforth😌</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: 'Comic Sans MS', cursive;
+      text-align: center;
+      padding: 50px;
+      color: #333;
+    }
+
+    h1 {
+      font-size: 40px;
+      animation: goyang 1s infinite alternate;
+    }
+
+    @keyframes goyang {
+      from { transform: rotate(-3deg); }
+      to { transform: rotate(3deg); }
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      background-color: #ff4e50;
+      color: white;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #fc913a;
+      transform: scale(1.1);
+    }
+
+    #pesan {
+      margin-top: 30px;
+      font-size: 22px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>HALO COWOK GANTENG AKU lily😌</h1>
+  <p>Klik tombol ini kalau kamu merasa paling ganteng sedunia</p>
+
+  <button onclick="muncul()">Klik Aku Dong aw aw😏</button>
+
+  <div id="pesan">
+    <p>
+      Selamat yaaa 🥰<br><br>
+      Kamu resmi dinyatakan:<br>
+      ✔ Paling ganteng<br>
+      ✔ Paling ngeselin tapi ngangenin<br>
+      ✔ Paling bikin aku senyum sendiri kaya orang ga waras kalau pap aowkaowkoakw<br><br>
+      Jangan kemana-mana ya lily.<br>
+      Dunia boleh chaos, tapi kamu jangan anjay😌
+    </p>
+  </div>
+
+  <script>
+    function muncul() {
+      document.getElementById("pesan").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
